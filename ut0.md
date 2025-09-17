@@ -45,7 +45,7 @@ Este módulo lleva asociados **6 resultados de aprendizaje**, es decir, cosas qu
 
 - **RA1**: Reconoce los **elementos y herramientas** que intervienen en el **desarrollo de un programa** informático, analizando sus **características** y las **fases** en las que actúan hasta llegar a su puesta en funcionamiento..
 
---
+------
 
 - **RA2**: Evalúa **entornos integrados de desarrollo** analizando sus **características** para editar código fuente y generar ejecutable.
 
@@ -53,7 +53,7 @@ Este módulo lleva asociados **6 resultados de aprendizaje**, es decir, cosas qu
 
 - **RA4**: **Optimiza código** empleando las herramientas disponibles en el entorno de desarrollo.
 
---
+------
 
 - **RA5**: **Genera diagramas de clases** valorando su importancia en el desarrollo de aplicaciones y empleando las herramientas disponibles en el entorno.
 
